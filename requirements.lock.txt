@@ -17,7 +17,7 @@ legacy-api-wrap==1.5
 matplotlib==3.11.2
 narwhals==2.26.0
 natsort==8.4.0
-numcodecs==0.16.5
+numcodecs==0.16.6
 numpy==2.4.6
 packaging==26.3
 pandas==2.3.3
